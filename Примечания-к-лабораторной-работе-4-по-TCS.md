@@ -2,4 +2,4 @@
 
 ![Окно настроек сервера](https://ospanel.io/forum/download/file.php?id=1999&mode=view)
 
-[https://ospanel.io/forum/viewtopic.php?t=3219](Решение проблемы пропавшего admin)
+[Решение проблемы описано здесь](https://ospanel.io/forum/viewtopic.php?t=3219)
