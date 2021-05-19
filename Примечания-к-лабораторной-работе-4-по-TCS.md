@@ -3,3 +3,5 @@
 ![Окно настроек сервера](https://ospanel.io/forum/download/file.php?id=1999&mode=view)
 
 [Решение проблемы описано здесь](https://ospanel.io/forum/viewtopic.php?t=3219)
+
+[Документация по дальнейшему подключению к базе здесь](https://ospanel.io/docs/)
